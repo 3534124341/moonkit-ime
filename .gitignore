@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建产物
+build/
+dist/
+out/
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# 本地皮肤与日志
+skins/local/
+*.log
+.DS_Store
+
+# 本地设计文档
+docs/方案.md
