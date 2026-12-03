@@ -33,3 +33,6 @@ tests/local/
 
 # 本地项目规则文档（不提交）
 AGENTS.md
+
+# 本地裸仓库镜像（submodule 上游镜像，不提交）
+.local/
